@@ -483,7 +483,7 @@ void sesiPengguna(const string &user) {
 int main() {
     srand((unsigned)time(NULL));
     cout << "========================================\n";
-    cout << "   CASHFLOW - Pengelolaan Keuangan Pribadi\n";
+    cout << " CASHFLOW - Pengelolaan Keuangan Pribadi\n";
     cout << "========================================\n";
     while (true) {
         cout << "\n1. Login\n2. Registrasi\n3. Lupa password\n0. Keluar\n";
